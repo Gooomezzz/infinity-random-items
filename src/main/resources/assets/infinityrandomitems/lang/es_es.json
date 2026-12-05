@@ -1,0 +1,7 @@
+{
+  "tooltip.infinityrandomitems.infinity": "Infinito",
+  "command.infinityrandomitems.get": "%s suelta %s en este mundo",
+  "command.infinityrandomitems.none": "%s todavía no tiene asignación (se crea la primera vez que ese bloque suelta algo)",
+  "command.infinityrandomitems.reroll": "%s ahora suelta %s",
+  "command.infinityrandomitems.empty_pool": "El conjunto de objetos aleatorios está vacío (revisa excludedItems en la config)"
+}

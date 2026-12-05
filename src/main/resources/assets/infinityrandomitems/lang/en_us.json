@@ -1,0 +1,7 @@
+{
+  "tooltip.infinityrandomitems.infinity": "Infinity",
+  "command.infinityrandomitems.get": "%s drops %s in this world",
+  "command.infinityrandomitems.none": "%s has no assignment yet (it is created the first time that block drops)",
+  "command.infinityrandomitems.reroll": "%s now drops %s",
+  "command.infinityrandomitems.empty_pool": "The random item pool is empty (check the excludedItems config)"
+}
